@@ -1,0 +1,14 @@
+C:\Users\L1ze\Downloads\Курсова_Хрестики-нулики_WinForms_2курс\obj\Debug\net8.0-windows\TicTacToeCoursework.WinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\L1ze\Downloads\Курсова_Хрестики-нулики_WinForms_2курс\obj\Debug\net8.0-windows\TicTacToeCoursework.WinForms.AssemblyInfoInputs.cache
+C:\Users\L1ze\Downloads\Курсова_Хрестики-нулики_WinForms_2курс\obj\Debug\net8.0-windows\TicTacToeCoursework.WinForms.AssemblyInfo.cs
+C:\Users\L1ze\Downloads\Курсова_Хрестики-нулики_WinForms_2курс\obj\Debug\net8.0-windows\TicTacToeCoursework.WinForms.csproj.CoreCompileInputs.cache
+C:\Users\L1ze\Downloads\Курсова_Хрестики-нулики_WinForms_2курс\bin\Debug\net8.0-windows\TicTacToeCoursework.WinForms.exe
+C:\Users\L1ze\Downloads\Курсова_Хрестики-нулики_WinForms_2курс\bin\Debug\net8.0-windows\TicTacToeCoursework.WinForms.deps.json
+C:\Users\L1ze\Downloads\Курсова_Хрестики-нулики_WinForms_2курс\bin\Debug\net8.0-windows\TicTacToeCoursework.WinForms.runtimeconfig.json
+C:\Users\L1ze\Downloads\Курсова_Хрестики-нулики_WinForms_2курс\bin\Debug\net8.0-windows\TicTacToeCoursework.WinForms.dll
+C:\Users\L1ze\Downloads\Курсова_Хрестики-нулики_WinForms_2курс\bin\Debug\net8.0-windows\TicTacToeCoursework.WinForms.pdb
+C:\Users\L1ze\Downloads\Курсова_Хрестики-нулики_WinForms_2курс\obj\Debug\net8.0-windows\TicTacToeCoursework.WinForms.dll
+C:\Users\L1ze\Downloads\Курсова_Хрестики-нулики_WinForms_2курс\obj\Debug\net8.0-windows\refint\TicTacToeCoursework.WinForms.dll
+C:\Users\L1ze\Downloads\Курсова_Хрестики-нулики_WinForms_2курс\obj\Debug\net8.0-windows\TicTacToeCoursework.WinForms.pdb
+C:\Users\L1ze\Downloads\Курсова_Хрестики-нулики_WinForms_2курс\obj\Debug\net8.0-windows\TicTacToeCoursework.WinForms.genruntimeconfig.cache
+C:\Users\L1ze\Downloads\Курсова_Хрестики-нулики_WinForms_2курс\obj\Debug\net8.0-windows\ref\TicTacToeCoursework.WinForms.dll

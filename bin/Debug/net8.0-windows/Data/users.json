@@ -1,0 +1,14 @@
+[
+  {
+    "Id": "03451e40-eda7-498e-a80f-203d4fd21c17",
+    "Username": "l1se",
+    "PasswordHash": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+    "Rating": 1215
+  },
+  {
+    "Id": "66262928-8727-41af-beb0-e11c967880a5",
+    "Username": "Volodimir Zelenskiy",
+    "PasswordHash": "ff463081dfeb9b3555e76e76f9d3df0bbbb4b00f0f829423888d0a859c6a4b8a",
+    "Rating": 975
+  }
+]
