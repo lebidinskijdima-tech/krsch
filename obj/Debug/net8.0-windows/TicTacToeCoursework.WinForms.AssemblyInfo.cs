@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TicTacToeCoursework.WinForms")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ac66bbd646d647ca946e2b13dcba471f7df837b7")]
 [assembly: System.Reflection.AssemblyProductAttribute("TicTacToeCoursework.WinForms")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TicTacToeCoursework.WinForms")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
